@@ -5,7 +5,7 @@ export const SWEET_ADDON_PRICE = 2000
 
 export const ADMINS = [
   { code: 'MJ', name: 'Manoj Jain',  email: 'jainsiddharth1807@gmail.com',  active: true },
-  { code: 'SJ', name: 'Sanjay Jain', email: 'jainsanjayd@gmail.com', active: true },
+  { code: 'SJ', name: 'Sanjay Jain', email: 'slimjim4204@gmail.com', active: true },
   { code: 'HS', name: 'Hardik Shah', email: 'hardik.shah@gmail.com', active: true },
   { code: 'RS', name: 'Ritul Shah',  email: 'ritul.shah@gmail.com',  active: true }
 ]

@@ -103,3 +103,8 @@ export const saveKitchenPlan = (date, centerId, data, admin) =>
   )
 
 export const poolTotal = (bookings) => bookings.reduce((sum, b) => sum + (b.totalAmount || 0), 0)
+
+export async function getBooking(id) {
+  const snap = await getDoc(doc(db, 'bookings', id))
+  return snap.exists() ? withId(snap) : null
+}
